@@ -1,0 +1,24 @@
+.centriranTekst {
+	text-align: center;
+}
+
+.profilnaSlika {
+	width: 250px;
+	border-radius: 30px;
+}
+
+.podvucenTekst {
+	text-decoration: underline;
+}
+
+.obojenTekst {
+	color: rgb(228, 184, 131);
+}
+
+.youTube img {
+	width: 80px;
+}
+
+.facebook img {
+	width: 80px;
+}
